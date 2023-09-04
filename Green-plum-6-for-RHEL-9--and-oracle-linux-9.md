@@ -3,6 +3,8 @@ Welcome to the gpdb-rhel9 wiki!
 
 gpdb6.23.tar.gz for RHEL 9  and oracle linux 9
 
+https://github.com/masadrasheed/gpdb-rhel9/blob/main/gpdb6.23.tar.gz
+
 
 
 untar gpdb6.23.gz and put in  /usr/local/gpdb  folder and set environment  /user/local/gpdb 
